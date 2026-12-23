@@ -1,0 +1,17 @@
+{
+  "id": "plant-slow",
+  "pr": "-",
+  "base": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "merged": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "b": "9effab821871428e89f81d0eca00ea6493e7f5a2",
+  "p": "be50b1ef6fe4904916f68817d7f0bb1a6e30173e",
+  "outcome": "regression",
+  "exitCode": "1",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "51402216882",
+  "attempt": "1",
+  "finished": "2026-12-23T18:18:38Z",
+  "image": "20261214.36.1",
+  "minutes": 4.8
+}

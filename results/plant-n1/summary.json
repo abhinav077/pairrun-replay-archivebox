@@ -1,0 +1,17 @@
+{
+  "id": "plant-n1",
+  "pr": "-",
+  "base": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "merged": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "b": "9effab821871428e89f81d0eca00ea6493e7f5a2",
+  "p": "74a95eb874587386b5d550dbf9bd68c131fcbd14",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "51402216882",
+  "attempt": "1",
+  "finished": "2026-12-23T18:13:31Z",
+  "image": "20261214.36.1",
+  "minutes": 7.3
+}
