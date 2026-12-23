@@ -1,0 +1,15 @@
+diff --git a/archivebox/core/views.py b/archivebox/core/views.py
+index e1923af8..148125f4 100644
+--- a/archivebox/core/views.py
++++ b/archivebox/core/views.py
+@@ -1881,9 +1881,7 @@ class PublicIndexView(ListView):
+             "status",
+             "output_size",
+             "permissions",
+-            # Modern replay URLs need the filesystem version and owner's name.
+-            # Deferring these caused four extra SELECTs per displayed snapshot.
+-            "fs_version",
++            # Modern replay URLs need the owner's name.
+             "crawl__created_by__username",
+         )
+ 
