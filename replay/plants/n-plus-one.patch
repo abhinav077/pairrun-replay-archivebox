@@ -1,14 +1,13 @@
 diff --git a/archivebox/core/admin_snapshots.py b/archivebox/core/admin_snapshots.py
-index 53ca8f0d..95340e3b 100644
+index 53ca8f0d..807d82f5 100644
 --- a/archivebox/core/admin_snapshots.py
 +++ b/archivebox/core/admin_snapshots.py
-@@ -1510,9 +1510,6 @@ class SnapshotAdmin(SearchResultsAdminMixin, ConfigEditorMixin, BaseModelAdmin):
-             ]
-         else:
-             prefetches = [
--                # The table and grid only display tag IDs and names, so fetching
--                # ownership and converting timestamps would add work per pill.
--                Prefetch("tags", queryset=Tag.objects.only("id", "name")),
-                 Prefetch(
-                     "crawl",
-                     queryset=Crawl.objects.select_related("created_by").only(
+@@ -1054,6 +1054,8 @@ class SnapshotAdmin(SearchResultsAdminMixin, ConfigEditorMixin, BaseModelAdmin):
+ 
+     @timed_admin_view
+     def changelist_view(self, request, extra_context=None):
++        for snapshot in Snapshot.objects.only("id")[:40]:
++            list(snapshot.tags.all())
+         # Django shares ModelAdmin instances; deferred rendering must keep its own request.
+         self = copy(self)
+         self.request = request
