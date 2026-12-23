@@ -1,0 +1,44 @@
+pr2061	2061	86fc791e56dfc0a65e9aacfe5c4ec33133248178	2511d87ad2f78459a279e9517d4730f684bba813	Link File records to the Process that produced each output
+pr2067	2067	b435aec7ae84a08ceb10a70b74c9d02b0a48ed73	26c620467feffe5f5673a5c77a4ac9ea8c9c749c	Collect unreported snapshot files once after hook cleanup
+pr2060	2060	23281df41369623c78ca34de63bd8f34f496f311	97cc5858e6ea9b6a511780a08f65effcd07e098e	Support regex searches in Rules and add an editable blocked snapshot fixture
+pr2044	2044	71457eeea17e0661567a77e94ad73b02e7a372d8	5f8ca9d7f5fe0ab3632bccfca2d0bda53f7d355c	Experiment with breadth-first crawling using per-plugin queues
+pr2054	2054	e9542f864dcc20a048f7cc62d8aeec5afb56f9be	fd3cf85d8a11a69d5b00378f75a444badc78d9f0	Use editable Before queuing rules to exclude low-value discovered URLs
+pr2053	2053	32264ee55fca26939d92ea98f2d155b1233225d5	61b572ca861b22e6964291f03fadddadae100e16	Reserve the SQLite writer before requesting snapshot deletion in the crawl API
+pr2052	2052	aa472244dda28290742c032362c7c6091951ca0c	22761f94db538795e5339307f37c5b654365dcf6	Separate concurrent search browser tests and avoid competing cleanup claims
+pr2051	2051	79f2361c13cfc2597ccd90764eb8bb645ab15e9f	bdab12c3790295dc3ef64409c738a2b730332d00	Trace the runner heartbeat and isolate full Chromium replays
+pr2046	2046	ad375aee450140815ec32a5d3151b4e7f8ad54d3	9217b1beb2f5dfce20f538e16c2e43a04a39d131	Seed three editable rules for stalled captures, retries and depth=1
+pr2048	2048	7665154061fc5f22476e2c9137a7a04bad8823c9	3db62bb5afb10d362033ce4d8a4e6d0e9765221f	Let measured memory bound capture concurrency growth
+aa01	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa02	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa03	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa04	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa05	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa06	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa07	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa08	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa09	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa10	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa11	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa12	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa13	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa14	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa15	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa16	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa17	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa18	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa19	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa20	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa21	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa22	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa23	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa24	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa25	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa26	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa27	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa28	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa29	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa30	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa31	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa32	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+aa33	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	A/A: the newest merged commit against itself
+try	-	2511d87ad2f78459a279e9517d4730f684bba813	2511d87ad2f78459a279e9517d4730f684bba813	Trial of the setup, quick mode, not counted
