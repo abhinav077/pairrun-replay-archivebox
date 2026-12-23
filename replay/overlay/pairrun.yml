@@ -10,7 +10,7 @@ app:
   # The web worker that `archivebox server` starts, alone: without its supervisor and the crawler.
   # SERVER_SECURITY_MODE: one address for all pages; the app's default uses subdomains.
   start: >-
-    PATH=$PWD/.venv/bin:$PATH DATA_DIR=$PWD/data SERVER_SECURITY_MODE=safe-onedomain-nojsreplay PUBLIC_INDEX=True
+    export PATH=$PWD/.venv/bin:$PATH DATA_DIR=$PWD/data && cd data && SERVER_SECURITY_MODE=safe-onedomain-nojsreplay PUBLIC_INDEX=True
     BASE_URL=http://localhost:$PORT WEB_CONCURRENCY=1
     python -m archivebox.http_server_pairrun --host=127.0.0.1 --port=$PORT --ws-max-size=1048576
   ready: /health/
