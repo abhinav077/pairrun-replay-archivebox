@@ -1,0 +1,30 @@
+# By hand: `pairrun init --yes` (1.4.0) at the top of the repository couldn't work out how to start
+# the app. From archivebox/ it wrote Django's development server and no build.
+version: 1
+
+app:
+  build: >-
+    pipx run uv sync --frozen --no-dev
+    && pipx run uv pip install opentelemetry-sdk==1.46.2 opentelemetry-exporter-otlp-proto-http==1.46.2 opentelemetry-instrumentation-django==0.67b2 opentelemetry-instrumentation-asgi==0.67b2 opentelemetry-instrumentation-sqlite3==0.67b2
+    && export PATH=$PWD/.venv/bin:$PATH DATA_DIR=$PWD/data && mkdir -p data && cd data && archivebox init
+  # The web worker that `archivebox server` starts, alone: without its supervisor and the crawler.
+  # SERVER_SECURITY_MODE: one address for all pages; the app's default uses subdomains.
+  start: >-
+    PATH=$PWD/.venv/bin:$PATH DATA_DIR=$PWD/data SERVER_SECURITY_MODE=safe-onedomain-nojsreplay PUBLIC_INDEX=True
+    BASE_URL=http://localhost:$PORT WEB_CONCURRENCY=1
+    python -m archivebox.http_server_pairrun --host=127.0.0.1 --port=$PORT --ws-max-size=1048576
+  ready: /health/
+  seed: >-
+    export PATH=$PWD/.venv/bin:$PATH DATA_DIR=$PWD/data && root=$PWD && cd data
+    && archivebox manage shell -c "exec(open('$root/perf/pairrun_seed.py').read())"
+    && DJANGO_SUPERUSER_PASSWORD=pairrun-test-only archivebox manage createsuperuser --noinput --username admin --email admin@example.com
+
+auth:
+  setup: perf/login.setup.ts
+
+flows:
+  - perf/home.spec.ts
+  - perf/snapshots.spec.ts
+  - perf/snapshot.spec.ts
+
+blocking: on
