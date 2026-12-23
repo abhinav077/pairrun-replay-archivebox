@@ -4,14 +4,14 @@
   "base": "2511d87ad2f78459a279e9517d4730f684bba813",
   "merged": "2511d87ad2f78459a279e9517d4730f684bba813",
   "b": "9effab821871428e89f81d0eca00ea6493e7f5a2",
-  "p": "b8fc31b29adbc3937a3a0e15ad64a7b8ebd3de12",
-  "outcome": "pass",
-  "exitCode": "0",
+  "p": "13e1231900a428ac45edd44e66d476a4b2aaa0d6",
+  "outcome": "regression",
+  "exitCode": "1",
   "mode": "full",
-  "cpu": "AMD EPYC 9V74 80-Core Processor",
-  "run": "51406947044",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "51409517941",
   "attempt": "1",
-  "finished": "2026-12-23T18:33:28Z",
+  "finished": "2026-12-23T18:46:04Z",
   "image": "20261214.36.1",
-  "minutes": 4.3
+  "minutes": 4.4
 }
