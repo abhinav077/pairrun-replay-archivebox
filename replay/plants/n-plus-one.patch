@@ -1,15 +1,14 @@
-diff --git a/archivebox/core/views.py b/archivebox/core/views.py
-index e1923af8..148125f4 100644
---- a/archivebox/core/views.py
-+++ b/archivebox/core/views.py
-@@ -1881,9 +1881,7 @@ class PublicIndexView(ListView):
-             "status",
-             "output_size",
-             "permissions",
--            # Modern replay URLs need the filesystem version and owner's name.
--            # Deferring these caused four extra SELECTs per displayed snapshot.
--            "fs_version",
-+            # Modern replay URLs need the owner's name.
-             "crawl__created_by__username",
-         )
- 
+diff --git a/archivebox/core/admin_snapshots.py b/archivebox/core/admin_snapshots.py
+index 53ca8f0d..95340e3b 100644
+--- a/archivebox/core/admin_snapshots.py
++++ b/archivebox/core/admin_snapshots.py
+@@ -1510,9 +1510,6 @@ class SnapshotAdmin(SearchResultsAdminMixin, ConfigEditorMixin, BaseModelAdmin):
+             ]
+         else:
+             prefetches = [
+-                # The table and grid only display tag IDs and names, so fetching
+-                # ownership and converting timestamps would add work per pill.
+-                Prefetch("tags", queryset=Tag.objects.only("id", "name")),
+                 Prefetch(
+                     "crawl",
+                     queryset=Crawl.objects.select_related("created_by").only(
