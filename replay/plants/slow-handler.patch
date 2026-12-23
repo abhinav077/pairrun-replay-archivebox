@@ -1,0 +1,12 @@
+diff --git a/archivebox/core/admin_snapshots.py b/archivebox/core/admin_snapshots.py
+index 53ca8f0d..d18bae7e 100644
+--- a/archivebox/core/admin_snapshots.py
++++ b/archivebox/core/admin_snapshots.py
+@@ -1054,6 +1054,7 @@ class SnapshotAdmin(SearchResultsAdminMixin, ConfigEditorMixin, BaseModelAdmin):
+ 
+     @timed_admin_view
+     def changelist_view(self, request, extra_context=None):
++        __import__("time").sleep(0.115)
+         # Django shares ModelAdmin instances; deferred rendering must keep its own request.
+         self = copy(self)
+         self.request = request
