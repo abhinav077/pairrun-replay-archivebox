@@ -1,0 +1,17 @@
+{
+  "id": "try",
+  "pr": "-",
+  "base": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "merged": "2511d87ad2f78459a279e9517d4730f684bba813",
+  "b": "64f607debf71cdb0ac4f4891565723829c5f4fa4",
+  "p": "64f607debf71cdb0ac4f4891565723829c5f4fa4",
+  "outcome": "error",
+  "exitCode": "3",
+  "mode": "quick",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "51329528862",
+  "attempt": "1",
+  "finished": "2026-12-23T12:15:37Z",
+  "image": "20261214.36.1",
+  "minutes": 0.7
+}
